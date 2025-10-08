@@ -1,0 +1,19 @@
+{
+  "redirects": [
+    {
+      "source": "/",                
+      "destination": "https://shop.nxtsq.com",
+      "permanent": true
+    },
+    {
+      "source": "/dallas25-ruffle",            
+      "destination": "https://sites.google.com/wifirental.us/dallas-akimatsuri2025-result/home",
+      "permanent": true
+    },
+    {
+      "source": "/dallas25-ruffle-enter",            
+      "destination": "https://docs.google.com/spreadsheets/d/1ZzxJLcvBQAqd7fiujKjlNRKHT-rahD-27g2DD3ws5jc/edit?gid=0#gid=0",
+      "permanent": true
+    }
+  ]
+}
